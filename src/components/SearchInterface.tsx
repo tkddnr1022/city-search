@@ -377,6 +377,30 @@ export default function SearchInterface() {
           <li>초기 로드 후 오프라인에서도 검색 가능합니다</li>
         </ul>
       </div>
+
+      {/* Footer Links */}
+      <div className="mt-8 pt-6 border-t text-center text-sm text-gray-500">
+        <p>
+          US cities data sourced from{' '}
+          <a
+            href="https://simplemaps.com/data/us-cities"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 hover:text-blue-800 underline"
+          >
+            SimpleMaps
+          </a>
+          {' • '}
+          <a
+            href="https://github.com/tkddnr1022/city-search"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-blue-600 hover:text-blue-800 underline"
+          >
+            GitHub Repository
+          </a>
+        </p>
+      </div>
     </div>
   );
 }
